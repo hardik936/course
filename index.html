@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- <link rel="icon" type="image/svg+xml" href="/vite.svg" /> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acadify | 7-Day Intensive Webinar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Acadify</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="#benefits">Why Join</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mentor">Mentor</a></li>
+          <li class="nav-item ms-3">
+            <a class="btn btn-outline-custom" href="#apply">Log In</a>
+          </li>
+          <li class="nav-item ms-2">
+            <a class="btn btn-primary-custom" href="#apply">Apply Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. Hero Section -->
+  <section class="hero-wrapper" id="apply">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-left">
+          <h1>Master Data Analytics in <span class="text-teal">1 Week.</span></h1>
+          <p class="hero-subtitle">
+            Join our intensive 7-Day Live Webinar. Learn Python, SQL, and Tableau from industry experts.
+            <br><br>
+            <strong>📅 Next Batch:</strong> Starts Monday
+          </p>
+          <div class="d-flex gap-3">
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-check-circle-fill text-teal"></i> <span>Live Sessions</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-check-circle-fill text-teal"></i> <span>Certificate Included</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5 offset-lg-1 mt-4 mt-lg-0">
+          <div class="hero-form-card">
+            <h4>Reserve Your Spot</h4>
+            <p class="text-muted small mb-3">Limited seats for free webinar access.</p>
+            <form>
+              <input type="text" class="form-control-custom" placeholder="First Name*">
+              <input type="email" class="form-control-custom" placeholder="Work Email*">
+              <input type="tel" class="form-control-custom" placeholder="Phone Number*">
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary-custom">Register for Webinar</button>
+              </div>
+              <p class="text-xs text-muted text-center mt-3 small" style="font-size: 0.8rem;">
+                Free for first 50 registrations.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Social Proof (Partners) -->
+  <section class="partners-section bg-white text-center border-bottom">
+    <div class="container">
+      <p class="small fw-bold text-muted mb-4 uppercase ls-1">TRUSTED BY TEAMS AT</p>
+      <div class="d-flex flex-wrap justify-content-center gap-5 align-items-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" class="partner-logo"
+          alt="Google">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" class="partner-logo" alt="IBM">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" class="partner-logo"
+          alt="Microsoft">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Sass_Logo_Color.svg" class="partner-logo"
+          alt="Sass">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/1024px-Amazon_Web_Services_Logo.svg.png"
+          class="partner-logo" alt="AWS">
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Webinar Schedule (Moved Up) -->
+  <section id="schedule" class="section-padding bg-beige">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Webinar <span class="text-teal">Schedule</span></h2>
+        <p class="text-muted">A packed 7-day roadmap to mastery.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="table-responsive">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Topic</th>
+                  <th>Time (IST)</th>
+                  <th>Key Takeaways</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Day"><strong>Day 1-2</strong><br><small class="text-muted">Mon-Tue</small></td>
+                  <td data-label="Topic" class="fw-bold text-teal">Python Fundamentals</td>
+                  <td data-label="Time (IST)"><span class="time-badge">7:00 PM - 9:00 PM</span></td>
+                  <td data-label="Key Takeaways">Variables, Loops, Functions, Pandas</td>
+                </tr>
+                <tr>
+                  <td data-label="Day"><strong>Day 3-4</strong><br><small class="text-muted">Wed-Thu</small></td>
+                  <td data-label="Topic" class="fw-bold text-teal">Data Visualization</td>
+                  <td data-label="Time (IST)"><span class="time-badge">7:00 PM - 9:00 PM</span></td>
+                  <td data-label="Key Takeaways">Matplotlib, Seaborn, Storytelling</td>
+                </tr>
+                <tr>
+                  <td data-label="Day"><strong>Day 5</strong><br><small class="text-muted">Fri</small></td>
+                  <td data-label="Topic" class="fw-bold text-teal">SQL Deep Dive</td>
+                  <td data-label="Time (IST)"><span class="time-badge">7:00 PM - 9:00 PM</span></td>
+                  <td data-label="Key Takeaways">Joins, Aggregations, Real DBs</td>
+                </tr>
+                <tr>
+                  <td data-label="Day"><strong>Day 6</strong><br><small class="text-muted">Sat</small></td>
+                  <td data-label="Topic" class="fw-bold text-teal">Machine Learning Intro</td>
+                  <td data-label="Time (IST)"><span class="time-badge">5:00 PM - 8:00 PM</span></td>
+                  <td data-label="Key Takeaways">Linear Regression, First Model</td>
+                </tr>
+                <tr>
+                  <td data-label="Day"><strong>Day 7</strong><br><small class="text-muted">Sun</small></td>
+                  <td data-label="Topic" class="fw-bold text-teal">Capstone & Career</td>
+                  <td data-label="Time (IST)"><span class="time-badge">10:00 AM - 1:00 PM</span></td>
+                  <td data-label="Key Takeaways">Live Project, Resume Building</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Why Join This Program (& Mentor) -->
+  <section id="benefits" class="section-padding bg-pattern">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Why Join This <span class="text-teal">Program?</span></h2>
+      </div>
+
+      <!-- Benefits Cards -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-3 reveal">
+          <div class="benefit-card text-center">
+            <i class="bi bi-camera-video benefit-icon"></i>
+            <h5>Live Interaction</h5>
+            <p class="text-muted small">Daily live classes with Q&A support. No recorded boring lectures.</p>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="benefit-card text-center">
+            <i class="bi bi-briefcase benefit-icon"></i>
+            <h5>Job Ready Skills</h5>
+            <p class="text-muted small">Curriculum designed by hiring managers from top tech firms.</p>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="benefit-card text-center">
+            <i class="bi bi-cpu benefit-icon"></i>
+            <h5>Learn AI Tools</h5>
+            <p class="text-muted small"><strong>Attain high-demand skills</strong> in AI & ChatGPT for Data Analytics.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="benefit-card text-center">
+            <i class="bi bi-award benefit-icon"></i>
+            <h5>Certification</h5>
+            <p class="text-muted small">Get a verified certificate of completion to boost your LinkedIn.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mentor Section (Integrated) -->
+      <div class="row align-items-center mt-5 pt-4 border-top" id="mentor">
+        <div class="col-lg-5 mb-4 mb-lg-0 reveal">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&fit=crop"
+            class="img-fluid about-img" alt="Mentor">
+        </div>
+        <div class="col-lg-6 offset-lg-1 reveal">
+          <h6 class="text-teal fw-bold text-uppercase">Meet Your Mentor</h6>
+          <h2>Dr. Sarah Mitchell</h2>
+          <p class="lead text-muted">Ex-Lead Data Scientist at Google & Stanford Alum.</p>
+          <p class="mb-4">
+            With over 12 years of experience in AI and Analytics, Sarah has mentored 10,000+ students.
+            She breaks down complex concepts into simple, actionable steps.
+          </p>
+          <div class="d-flex gap-4">
+            <div>
+              <h3 class="mb-0 text-teal">12+</h3>
+              <small>Years Exp.</small>
+            </div>
+            <div>
+              <h3 class="mb-0 text-teal">50k+</h3>
+              <small>Students</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. Student Success (Testimonials) -->
+  <section id="testimonials" class="section-padding bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Student <span class="text-teal">Success Stories</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="testimonial-card">
+            <span class="quote-mark">“</span>
+            <p class="text-secondary italic">
+              "I switched from a sales role to a Data Analyst in just 3 months. The live webinar gave me the roadmap I
+              needed. Dr. Sarah is amazing!"
+            </p>
+            <div class="student-info">
+              <img src="https://randomuser.me/api/portraits/women/48.jpg" alt="Student">
+              <div>
+                <h6 class="mb-0 fw-bold">Priya Sharma</h6>
+                <small class="text-teal">Data Analyst @ Swiggy</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="testimonial-card">
+            <span class="quote-mark">“</span>
+            <p class="text-secondary italic">
+              "The 7-day structure is intense but worth it. I learned more SQL here than in my 4-year degree. Highly
+              recommended for beginners."
+            </p>
+            <div class="student-info">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Student">
+              <div>
+                <h6 class="mb-0 fw-bold">Rahul Verma</h6>
+                <small class="text-teal">Junior DA @ Flipkart</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Primary CTA -->
+  <section class="cta-band">
+    <div class="container text-center">
+      <h2 class="mb-4">Ready to kickstart your career?</h2>
+      <a href="#apply" class="btn btn-primary-custom btn-lg">Apply for Free Webinar</a>
+      <p class="mt-3 text-white-50 small">Limited spots available.</p>
+    </div>
+  </section>
+
+  <!-- 7. Footer -->
+  <footer>
+    <div class="container text-center">
+      <h4 class="mb-3 text-white">Acadify</h4>
+      <p class="mb-4">Empowering the next generation of data leaders.</p>
+      <div class="d-flex justify-content-center gap-3 mb-4">
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#apply">Contact</a>
+      </div>
+
+      <!-- Social Media Icons -->
+      <div class="d-flex justify-content-center gap-4 mb-4">
+        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="bi bi-globe"></i></a>
+      </div>
+
+      <small>&copy; 2025 Acadify. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <div id="countdown-bar" class="countdown-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center gap-3">
+        <span class="fw-bold text-uppercase small text-white-50 d-none d-md-block">Next Webinar Starts In:</span>
+        <div class="timer-display">
+          <span class="timer-digit" id="days">02</span> d :
+          <span class="timer-digit" id="hours">14</span> h :
+          <span class="timer-digit" id="minutes">30</span> m
+        </div>
+      </div>
+      <a href="#apply" class="btn btn-sm btn-primary-custom ms-3">Reserve Seat</a>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
